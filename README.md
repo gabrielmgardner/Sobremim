@@ -1,4 +1,4 @@
-Olá, eu sou James Marques 👋
+Olá, eu sou Gabriel Gadani 👋
 Sou estudante de Ciência da Computação e aspirante a desenvolvedor Full Stack, buscando oportunidades para aplicar e ampliar minhas habilidades em tecnologias de desenvolvimento web e móvel. Além disso, tenho um interesse especial em Robótica e Inteligência Artificial , que considero fascinantes áreas de estudo e pesquisa.
 
 📬 Contato
